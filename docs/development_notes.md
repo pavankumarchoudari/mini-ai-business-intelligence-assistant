@@ -13,8 +13,7 @@
 
 
 
-## Debugging approach
-Record the exact error, the command or test used to reproduce it, the code change, and the result after fixing it.
+
 
 ## What I would improve with one more day
 - Add richer date-range and category filters.
