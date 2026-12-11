@@ -1,6 +1,6 @@
 # AI tools, development process, and reflection
 
-> Before submission, edit this file so it accurately describes the tools and steps you personally used.
+
 
 ## AI tools used
 - ChatGPT: used as an AI coding assistant to plan the architecture, explain implementation choices, and help draft/debug code.
@@ -11,8 +11,7 @@
 - Helped review input validation, error handling, and safe query design.
 - All business metrics are computed by predefined SQL queries against the SQLite database.
 
-## Problems encountered
-Record the actual problems encountered while setting up, running, and testing the application.
+
 
 ## Debugging approach
 Record the exact error, the command or test used to reproduce it, the code change, and the result after fixing it.
